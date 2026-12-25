@@ -1,0 +1,9 @@
+.wide-gap {
+  /* ラベルが上に動く分、入力グループの高さを確保 */
+  --size: 64px;
+}
+
+.wide-gap [igxLabel] {
+  /* ラベルは、この値の半分だけ上に移動する */
+  --ig-caption-margin-bottom: 1rem;
+}
